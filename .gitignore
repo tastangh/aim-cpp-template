@@ -1,11 +1,13 @@
-# Executables
-bin/
-
-# CMake build directory
 build/
-
-# clangd cache
-.cache/
-
-# coverage data
-coverage/
+bin/
+*.o
+*.so
+*.so.*
+*.a
+*.la
+deps/aim-driver/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+HANDOFF.md
